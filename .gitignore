@@ -1,0 +1,19 @@
+# Material de referência da marca (o site não usa)
+identidade/
+*.zip
+
+# Segredos e configuração local
+.env
+.env.*
+.claude/settings.local.json
+
+# Deploy e dependências
+.vercel/
+node_modules/
+
+# Sistema e editores
+.DS_Store
+*.log
+*.swp
+.idea/
+.vscode/
